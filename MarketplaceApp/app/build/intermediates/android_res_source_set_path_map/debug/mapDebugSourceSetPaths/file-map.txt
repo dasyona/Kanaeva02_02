@@ -1,0 +1,7 @@
+com.example.marketplace.app-pngs-0 C:\вайбкодинг\MarketplaceApp\app\build\generated\res\pngs\debug
+com.example.marketplace.app-updated_navigation_xml-1 C:\вайбкодинг\MarketplaceApp\app\build\generated\updated_navigation_xml\debug
+com.example.marketplace.app-packageDebugResources-2 C:\вайбкодинг\MarketplaceApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.marketplace.app-packageDebugResources-3 C:\вайбкодинг\MarketplaceApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.marketplace.app-debug-4 C:\вайбкодинг\MarketplaceApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.marketplace.app-debug-5 C:\вайбкодинг\MarketplaceApp\app\src\debug\res
+com.example.marketplace.app-main-6 C:\вайбкодинг\MarketplaceApp\app\src\main\res

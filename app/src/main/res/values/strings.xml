@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KanaevaD_02_02</string>
+
+    <!-- Первый экран -->
+    <string name="title_converter">Конвертер единиц\nинформации</string>
+    <string name="hint_login">Введите логин</string>
+    <string name="hint_password">Введите пароль</string>
+    <string name="start">Начать</string>
+    <string name="logo_description">Иллюстрация конвертера единиц информации</string>
+
+    <!-- Второй экран -->
+    <string name="title_second">Выбор единиц\nинформации</string>
+    <string name="hint_number">Введите число</string>
+    <string name="from_label">Из</string>
+    <string name="to_label">В</string>
+    <string name="hint_result">Результат</string>
+    <string name="calculate">Вычислить</string>
+
+    <!-- Третий экран -->
+    <string name="entered_number">Введенное число</string>
+    <string name="registration">Регистрация</string>
+
+    <!-- Диалоги и сообщения -->
+    <string name="error_title">Ошибка</string>
+    <string name="ok">OK</string>
+    <string name="enter_login_password">Введите логин и пароль</string>
+    <string name="wrong_credentials">Неверный логин или пароль</string>
+    <string name="enter_number">Введите число</string>
+    <string name="invalid_number">Введите корректное число</string>
+
+    <string-array name="units">
+        <item>Байт</item>
+        <item>Килобайт</item>
+        <item>Мегабайт</item>
+        <item>Гигабайт</item>
+    </string-array>
+</resources>

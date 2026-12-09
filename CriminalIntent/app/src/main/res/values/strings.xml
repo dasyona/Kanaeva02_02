@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">CriminalIntent</string>
+    <string name="crime_title_hint">Введите название преступления.</string>
+    <string name="crime_title_label">Название</string>
+    <string name="crime_details_label">Детали</string>
+    <string name="crime_solved_label">Раскрыто</string>
+
+    <string name="crime_category_label">Категория преступления</string>
+    <string name="choose_suspect">Выбрать подозреваемого</string>
+    <string name="call_suspect">Позвонить подозреваемому</string>
+    <string name="send_report">Отправить отчёт</string>
+    <string name="info_button">Информация</string>
+    <string name="info_title">Информация о преступлении</string>
+    <string name="info_empty">Пока нет сохранённых записей</string>
+    <string name="responsible_person">Ответственный: Канаева Д.М.</string>
+    <string name="no_suspect">Сначала выберите подозреваемого</string>
+    <string name="no_phone">У подозреваемого нет номера телефона</string>
+    <string name="permission_denied">Без доступа к контактам выбрать подозреваемого нельзя</string>
+    <string name="suspect_wrong_letter">Для категории «%1$s» подходят только фамилии на буквы %2$s</string>
+    <string name="report_subject">Отчёт о преступлении</string>
+
+    <string name="report_no_title">Без названия</string>
+    <string name="report_solved">Раскрыто</string>
+    <string name="report_unsolved">Не раскрыто</string>
+    <string name="report_no_suspect">не выбран</string>
+    <string name="report_no_phone">нет</string>
+    <string name="crime_report">Преступление: %1$s\nКатегория: %2$s\nПодозреваемый: %3$s\nТелефон: %4$s\nСтатус: %5$s</string>
+
+    <string-array name="crime_categories">
+        <item>Административное</item>
+        <item>Уголовное</item>
+        <item>Экономическое</item>
+    </string-array>
+</resources>
